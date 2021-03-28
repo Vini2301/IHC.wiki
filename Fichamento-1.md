@@ -5,8 +5,8 @@ O artigo baseando-se em _Gender Advertisements_ de Goffman e utilizando da categ
 ## 2. Fichamento Bibliográfico
 * _White family_ (Família Branca) é a família em que a sua totalidade de indivíduos são brancos (páginas 99, 100, 105 até 111). 
 * _Black family_ (Família Negra) é a família em que a sua totalidade de indivíduos são negros (páginas 99, 100, 105 até 111). 
-* _Representação imagética_ é a concepção imaginária ou padrão imaginário sobre determinado assunto (páginas 102, 103 e 109).
-* _Ritualização_ é a manutenção de padrões sociais estabelecidos (páginas 99, 100, 102, 103, 105, 109, 110, 111 e 112).
+* Representação imagética é a concepção imaginária ou padrão imaginário sobre determinado assunto (páginas 102, 103 e 109).
+* Ritualização é a manutenção de padrões sociais estabelecidos (páginas 99, 100, 102, 103, 105, 109, 110, 111 e 112).
 ## 3. Fichamento de Citações
 * "O cerne da questão aqui exposta reside na percepção de que as dinâmicas de poder existentes são reproduzidas em ferramentas digitais que se propõem “disruptivas” (ADNER, 2002), perpetuando antigas ideologias e representações, além de negligenciar novas narrativas e demandas sociais contemporâneas, como se fosse possível posicionar o ciberespaço como um espaço para a transcendência da raça, da classe e do gênero (HOBSON, 2008, p. 112)."
 * "O conceito de solidão da mulher negra é um desdobramento identificado na sociedade brasileira atual como resultado de um conjunto de elementos socialmente estruturados remanescentes do racismo moderno."
